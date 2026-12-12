@@ -1,0 +1,12 @@
+services:
+  utilityiq:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      UTILITY_DEMO: '1'
+      UTILITY_PASSWORD: ${UTILITY_PASSWORD:?Set a demo password in .env}
+      UTILITY_SECRET: ${UTILITY_SECRET:?Set a random signing key in .env}
+      UTILITY_DB: /app/data/utility.db
+    volumes: [utility_data:/app/data]
+volumes:
+  utility_data:

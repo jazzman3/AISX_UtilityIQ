@@ -1,0 +1,18 @@
+{
+  "asset": {
+    "roc_auc": 0.849,
+    "brier": 0.148,
+    "holdout_rows": 600
+  },
+  "forecast": {
+    "mae_mw": 2.559,
+    "seasonal_naive_mae_mw": 4.817,
+    "holdout_hours": 720
+  },
+  "retrieval": {
+    "cases": 5,
+    "recall_at_3": 1.0,
+    "mrr": 1.0,
+    "scope": "hand-authored synthetic retrieval questions; not production accuracy"
+  }
+}
